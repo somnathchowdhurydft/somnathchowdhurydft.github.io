@@ -4,9 +4,7 @@ b.addEventListener('click',()=>n.classList.toggle('open'));
 n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>n.classList.remove('open')));
 
 // Revision 8 gallery: smooth left-to-right transition, auto-play + manual controls.
-(() => {
-  const slider = document.querySelector('.gallery-slider');
-  if (!slider) return;
+document.querySelectorAll('.gallery-slider').forEach(slider => {
 
   const slides = [...slider.querySelectorAll('.gallery-slide')];
   const prev = slider.querySelector('.gallery-prev');
@@ -75,4 +73,4 @@ n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>n.classList.re
   slider.addEventListener('mouseleave', restart);
 
   restart();
-})();
+});
